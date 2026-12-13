@@ -1,0 +1,10 @@
+Synthetic Seismic Tomography Dataset — Model 4 (Overthrust Fault Model)
+==========================================================================
+Deskripsi      : Model kecepatan 2D Overthrust dengan antiklin & sesar naik konvergen (2.00-4.50 km/s) mengadopsi Fig. 10a Gou et al. (2023).
+Forward Solver : Fast Marching Method (FMM - Library scikit-fmm)
+Grid Size      : 101 x 101 nodes (dz=0.0100, dx=0.0100 km)
+Velocity Range : [2.0000, 4.5000] km/s
+Jumlah Source  : 51
+Jumlah Receiver: 102
+Total T_obs    : 5202 data waktu tempuh
+Rentang T_obs  : [0.000000, 0.443421] s

@@ -1,0 +1,28 @@
+======================================================================
+Laporan Hasil Inversi Tomografi Seismik Berbasis PINN
+======================================================================
+Waktu Eksekusi     : 2026-12-12 07:55:33
+Total Durasi       : 564.25 detik (9.40 menit)
+Device Komputasi   : CPU
+Direktori Data     : generate_model_all\model_3_salt_model
+Direktori Output   : pinn_all\model_3_salt_model
+
+Geometri Data Observasi (Identik dengan FMM):
+  - Jumlah Sumber    : 51 sources
+  - Jumlah Stasiun   : 102 receivers
+  - Total T_obs      : 5201 pasangan source-receiver
+  - Titik Kolokasi   : 132117 titik PDE
+
+Konfigurasi Optimasi:
+  - Adam Epochs      : 150
+  - L-BFGS Steps     : 350
+  - Learning Rate    : 0.003
+
+Kuantifikasi Kinerja Inversi:
+  - Velocity MAE   : 0.16889 km/s (168.89 m/s)
+  - Velocity RMSE  : 0.26307 km/s (263.07 m/s)
+  - Max Vel Error  : 1.08034 km/s
+  - Relative Error : 5.25 %
+  - Traveltime MAE : 2.148 ms (0.002148 s)
+  - Traveltime RMSE: 2.854 ms (0.002854 s)
+======================================================================

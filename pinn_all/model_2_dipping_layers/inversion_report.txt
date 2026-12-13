@@ -1,0 +1,28 @@
+======================================================================
+Laporan Hasil Inversi Tomografi Seismik Berbasis PINN
+======================================================================
+Waktu Eksekusi     : 2026-12-12 07:46:02
+Total Durasi       : 623.30 detik (10.39 menit)
+Device Komputasi   : CPU
+Direktori Data     : generate_model_all\model_2_dipping_layers
+Direktori Output   : pinn_all\model_2_dipping_layers
+
+Geometri Data Observasi (Identik dengan FMM):
+  - Jumlah Sumber    : 51 sources
+  - Jumlah Stasiun   : 102 receivers
+  - Total T_obs      : 5201 pasangan source-receiver
+  - Titik Kolokasi   : 132081 titik PDE
+
+Konfigurasi Optimasi:
+  - Adam Epochs      : 150
+  - L-BFGS Steps     : 350
+  - Learning Rate    : 0.003
+
+Kuantifikasi Kinerja Inversi:
+  - Velocity MAE   : 0.01467 km/s (14.67 m/s)
+  - Velocity RMSE  : 0.02000 km/s (20.00 m/s)
+  - Max Vel Error  : 0.08591 km/s
+  - Relative Error : 0.50 %
+  - Traveltime MAE : 0.559 ms (0.000559 s)
+  - Traveltime RMSE: 0.713 ms (0.000713 s)
+======================================================================

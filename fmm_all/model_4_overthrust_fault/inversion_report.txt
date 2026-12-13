@@ -1,0 +1,27 @@
+======================================================================
+FMM + pyGIMLi Tomography: Laporan Hasil Inversi Seismik Konvensional
+======================================================================
+Waktu Eksekusi     : 2026-12-12 07:24:44
+Total Durasi       : 202.80 detik
+Metode Forward     : Fast Marching Method (Library scikit-fmm / skfmm)
+Metode Inversi     : Library pyGIMLi (pg.frameworks.Inversion Gauss-Newton)
+Direktori Data     : generate_model_all\model_4_overthrust_fault
+Direktori Output   : fmm_all\model_4_overthrust_fault
+
+Geometri Data Observasi:
+  - Jumlah Sumber    : 51 sources
+  - Jumlah Stasiun   : 102 receivers
+  - Total T_obs      : 5201 pasangan source-receiver
+
+Konfigurasi Parameter Inversi:
+  - Iterasi pyGIMLi     : 8
+  - Regularisasi Lambda : 15.0
+
+Kuantifikasi Kinerja Inversi:
+  - Velocity MAE   : 0.28607 km/s (286.07 m/s)
+  - Velocity RMSE  : 0.38617 km/s (386.17 m/s)
+  - Max Vel Error  : 1.62814 km/s
+  - Relative Error : 8.37 %
+  - Traveltime MAE : 4.598 ms (0.004598 s)
+  - Traveltime RMSE: 6.191 ms (0.006191 s)
+======================================================================
